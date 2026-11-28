@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upgrade to Pro</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f8fafc;
+      padding: 1.5rem;
+    }
+    .pricing-card {
+      background: #ffffff;
+      border: 2px solid #f59e0b;
+      border-radius: 14px;
+      padding: 2.2rem;
+      max-width: 360px;
+      width: 100%;
+      box-shadow: 0 12px 24px rgba(245, 158, 11, 0.12);
+      position: relative;
+    }
+    .pro-tag {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: #f59e0b;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    h2 { font-size: 1.4rem; color: #0f172a; margin-bottom: 0.5rem; }
+    .price { font-size: 2.4rem; font-weight: 800; color: #0f172a; margin-bottom: 1.2rem; }
+    .price span { font-size: 0.95rem; font-weight: 400; color: #64748b; }
+    ul { list-style: none; margin-bottom: 1.8rem; }
+    li {
+      padding: 0.45rem 0;
+      color: #334155;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    li::before { content: "✓"; color: #f59e0b; font-weight: bold; }
+    button {
+      width: 100%;
+      padding: 0.85rem;
+      background: #0f172a;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #1e293b; }
+  </style>
+</head>
+<body>
+
+  <div class="pricing-card">
+    <span class="pro-tag">Pro Plan</span>
+    <h2>Unlock Advanced Tools</h2>
+    <div class="price">$19<span>/month</span></div>
+    <ul>
+      <li>Unlimited cloud projects</li>
+      <li>Priority 24/7 support</li>
+      <li>Custom domain & analytics</li>
+      <li>Export in high resolution</li>
+    </ul>
+    <button onclick="alert('Redirecting to checkout...')">Upgrade Now</button>
+  </div>
+
+</body>
+</html>
