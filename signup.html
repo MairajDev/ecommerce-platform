@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Split Sign Up</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      display: flex;
+      background: #1e293b;
+      border-radius: 12px;
+      overflow: hidden;
+      max-width: 750px;
+      width: 90%;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    .brand-side {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      padding: 2.5rem;
+      width: 45%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .brand-side h1 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .brand-side p { font-size: 0.9rem; opacity: 0.9; line-height: 1.5; }
+    .form-side { padding: 2.5rem; width: 55%; }
+    h2 { margin-bottom: 1.5rem; font-size: 1.4rem; }
+    input {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      color: #fff;
+    }
+    input:focus { outline: none; border-color: #8b5cf6; }
+    .checkbox { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: #94a3b8; margin-bottom: 1.2rem; }
+    .checkbox input { width: auto; margin: 0; }
+    button {
+      width: 100%;
+      padding: 0.75rem;
+      background: #6366f1;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #4f46e5; }
+    @media (max-width: 600px) {
+      .container { flex-direction: column; }
+      .brand-side, .form-side { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="brand-side">
+      <h1>Join Us</h1>
+      <p>Create an account to access your dashboard, track progress, and connect with your team.</p>
+    </div>
+    <div class="form-side">
+      <h2>Register</h2>
+      <form>
+        <input type="text" placeholder="Username" required>
+        <input type="email" placeholder="Work Email" required>
+        <input type="password" placeholder="Create Password" required>
+        <label class="checkbox">
+          <input type="checkbox" required> I agree to the Terms & Privacy Policy
+        </label>
+        <button type="submit">Get Started</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
