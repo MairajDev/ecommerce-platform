@@ -188,8 +188,13 @@
 
   <main class="login-card">
     <div class="login-header">
+<<<<<<< HEAD
+      <h1>Welcome Back again........</h1>
+      <p>Sign in to continue to your account</p>
+=======
       <h1>Welcome Back</h1>
       <p>Sign in to continue to your account and Enjoy</p>
+>>>>>>> 10edffad80cb078b2d584f38dddc459301f4d2d8
     </div>
 
     <form id="loginForm" novalidate>
@@ -265,8 +270,13 @@
         return;
       }
 
+<<<<<<< HEAD
+      if (password.length < 17) {
+        statusMessage.textContent = 'Password must be at least 17 characters.';
+=======
       if (password.length < 14) {
         statusMessage.textContent = 'Password must be at least 14 characters.';
+>>>>>>> 10edffad80cb078b2d584f38dddc459301f4d2d8
         statusMessage.classList.add('error');
         return;
       }
